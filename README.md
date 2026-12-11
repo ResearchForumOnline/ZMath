@@ -116,7 +116,7 @@ your browser, computer, passphrase or delivery channel is secure.
 
 ## Licence
 
-The proposed [ZMath licence](LICENSE) grants the UK Government, Ministry of
+The [ZMath licence](LICENSE) grants the UK Government, Ministry of
 Defence and UK Armed Forces permission to use the covered author-owned material
 for official purposes without payment, registration or a separate agreement.
 Others need prior written permission where no existing licence or law permits
