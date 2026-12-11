@@ -1,131 +1,49 @@
-# PolyForm Noncommercial License 1.0.0
+# ZMath source licence — UK government access and other uses
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+Copyright 2026 Shafaet Brady Hussain.
 
-## Acceptance
+This licence applies only to material in this repository that Shafaet Brady
+Hussain owns or is authorised to license under these terms ("Covered Material").
+It does not replace applicable third-party or separately licensed terms.
 
-In order to get any license under these terms, you must agree
-to them as both strict obligations and conditions to all
-your licenses.
+## UK government and defence
 
-## Copyright License
+The UK Government, its departments and agencies, the Ministry of Defence and
+the UK Armed Forces may use, reproduce, run, study, modify and distribute Covered
+Material, including modifications, for official purposes worldwide, without
+charge, registration, separate agreement or permission from the copyright
+holder. Their employees and contractors may do so when acting on their behalf
+for those official purposes. Distribution under this grant does not itself
+grant the recipient rights for independent purposes.
 
-The licensor grants you a copyright license for the
-software to do everything you might do with the software
-that would otherwise infringe the licensor's copyright
-in it for any permitted purpose.  However, you may
-only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works
-based on the software according to [Changes and New Works
-License](#changes-and-new-works-license).
+For those official purposes the rights holder also grants a royalty-free
+licence to patent claims, if any, that the rights holder can license and that
+are necessarily infringed by exercising the rights granted above.
 
-## Distribution License
+## Everyone else
 
-The licensor grants you an additional copyright license
-to distribute copies of the software.  Your license
-to distribute covers distributing the software with
-changes and new works permitted by [Changes and New Works
-License](#changes-and-new-works-license).
+Other people, companies, organisations and governments must obtain the rights
+holder's prior written permission for uses of Covered Material requiring
+copyright or patent permission, unless an existing licence, a separate grant,
+or applicable law already permits the use. The rights holder may agree to
+payment, a contribution, or other terms in a separate written agreement; a
+contribution alone is not permission. Contact the rights holder through the
+[ResearchForumOnline GitHub profile](https://github.com/ResearchForumOnline).
 
-## Notices
+## Existing rights and third-party material
 
-You must ensure that anyone who gets a copy of any part of
-the software from you also gets a copy of these terms or the
-URL for them above, as well as copies of any plain-text lines
-beginning with `Required Notice:` that the licensor provided
-with the software.  For example:
+Earlier licences and permissions already granted for copies or material
+continue according to their own terms. In particular, the prior PolyForm
+Noncommercial 1.0.0 release permits government institutions and other
+qualifying noncommercial uses as specified in that licence. Research papers
+released under CC BY 4.0 retain that licence, including commercial rights.
+Nothing here takes away those rights, overrides third-party terms, or limits
+rights provided by law. This licence cannot restrict the independent use of
+ideas or mathematical principles where copyright does not protect them.
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+## Disclaimer
 
-## Changes and New Works License
-
-The licensor grants you an additional copyright license to
-make changes and new works based on the software for any
-permitted purpose.
-
-## Patent License
-
-The licensor grants you a patent license for the software that
-covers patent claims the licensor can license, or becomes able
-to license, that you would infringe by using the software.
-
-## Noncommercial Purposes
-
-Any noncommercial purpose is a permitted purpose.
-
-## Personal Uses
-
-Personal use for research, experiment, and testing for
-the benefit of public knowledge, personal study, private
-entertainment, hobby projects, amateur pursuits, or religious
-observance, without any anticipated commercial application,
-is use for a permitted purpose.
-
-## Noncommercial Organizations
-
-Use by any charitable organization, educational institution,
-public research organization, public safety or health
-organization, environmental protection organization,
-or government institution is use for a permitted purpose
-regardless of the source of funding or obligations resulting
-from the funding.
-
-## Fair Use
-
-You may have "fair use" rights for the software under the
-law. These terms do not limit them.
-
-## No Other Rights
-
-These terms do not allow you to sublicense or transfer any of
-your licenses to anyone else, or prevent the licensor from
-granting licenses to anyone else.  These terms do not imply
-any other licenses.
-
-## Patent Defense
-
-If you make any written claim that the software infringes or
-contributes to infringement of any patent, your patent license
-for the software granted under these terms ends immediately. If
-your company makes such a claim, your patent license ends
-immediately for work on behalf of your company.
-
-## Violations
-
-The first time you are notified in writing that you have
-violated any of these terms, or done anything with the software
-not covered by your licenses, your licenses can nonetheless
-continue if you come into full compliance with these terms,
-and take practical steps to correct past violations, within
-32 days of receiving notice.  Otherwise, all your licenses
-end immediately.
-
-## No Liability
-
-***As far as the law allows, the software comes as is, without
-any warranty or condition, and the licensor will not be liable
-to you for any damages arising out of these terms or the use
-or nature of the software, under any kind of legal claim.***
-
-## Definitions
-
-The **licensor** is the individual or entity offering these
-terms, and the **software** is the software the licensor makes
-available under these terms.
-
-**You** refers to the individual or entity agreeing to these
-terms.
-
-**Your company** is any legal entity, sole proprietorship,
-or other kind of organization that you work for, plus all
-organizations that have control over, are under the control of,
-or are under common control with that organization.  **Control**
-means ownership of substantially all the assets of an entity,
-or the power to direct its management and policies by vote,
-contract, or otherwise.  Control can be direct or indirect.
-
-**Your licenses** are all the licenses granted to you for the
-software under these terms.
-
-**Use** means anything you do with the software requiring one
-of your licenses.
+The Covered Material is provided "as is", without warranties or conditions of
+any kind, to the extent permitted by law. To the extent permitted by law, the
+rights holder is not liable for claims, damages or other liability arising
+from the Covered Material or its use.

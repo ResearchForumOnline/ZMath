@@ -114,19 +114,21 @@ contracts, local UI actions and the absence of network APIs. These are author-si
 regression tests, not independent cryptographic certification or assurance that
 your browser, computer, passphrase or delivery channel is secure.
 
-## License
+## Licence
 
-**This new reviewed user-owned code release is noncommercial source-available**
-under [PolyForm Noncommercial License 1.0.0](LICENSE). See [NOTICE](NOTICE) for the
-required copyright notice. A noncommercial restriction means it is not an
-unrestricted open-source license. Contact the copyright holder before commercial
-use; this repository does not grant that use.
+The [ZMath licence](LICENSE) grants the UK Government, Ministry of
+Defence and UK Armed Forces permission to use the covered author-owned material
+for official purposes without payment, registration or a separate agreement.
+Others need prior written permission where no existing licence or law permits
+their intended use; payment or a contribution can be agreed with the rights
+holder. See [NOTICE](NOTICE).
 
-Existing research papers already distributed under CC BY 4.0 keep that license,
-including its commercial permissions. Earlier grants cannot be withdrawn from
-those copies by changing this repository. Third-party code and standards retain
-their own rights and are not relicensed here. This small release contains no
-bundled third-party libraries; browser Web Crypto and Node are platform facilities.
+Earlier grants remain in effect for material covered by them. In particular,
+the prior PolyForm Noncommercial 1.0.0 release permits government institutions
+and qualifying noncommercial users under its own terms. Existing research papers
+released under CC BY 4.0 retain that licence and its commercial permissions.
+Third-party code and standards retain their own rights. The new terms do not
+remove those permissions or establish exclusive rights over mathematical ideas.
 
 The [research repository](https://github.com/ResearchForumOnline/research) remains
 the home of the papers and public reproducibility companions. Historical website

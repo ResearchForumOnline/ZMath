@@ -50,4 +50,4 @@ The existing [protected-communications paper](https://github.com/ResearchForumOn
 
 Run `npm test` from the repository root. This includes the unchanged six-test vault suite plus new UI, source-hash, bounds and independent signed-envelope checks. **Run local self-test** checks synthetic encryption, decryption and wrong-passphrase rejection without using your entered content or inputs.
 
-Newly published author-owned code is covered by [PolyForm Noncommercial 1.0.0](../LICENSE) and the [required notice](../NOTICE). Earlier research papers retain their existing licenses. These tests are regression evidence, not an independent cryptographic audit.
+See the [ZMath licence](../LICENSE) for the UK government and defence grant and terms for other uses. Prior PolyForm Noncommercial grants and earlier research-paper licences remain in effect under their own terms. These tests are regression evidence, not an independent cryptographic audit.
