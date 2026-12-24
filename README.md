@@ -4,6 +4,10 @@
 messages, preserved after the original hosted services were retired. No main
 node, login, API key, hosted database, subscription or company endpoint is needed.
 
+> **[No use by Anthropic or Claude](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)**
+>
+> Please do not send my ZMath work to Claude or use it to train or evaluate Anthropic models. The [ZMath licence](LICENSE), including its UK government and defence permissions, remains unchanged.
+
 ## Run locally
 
 **[Open the static browser app](https://researchforumonline.github.io/ZMath/)**

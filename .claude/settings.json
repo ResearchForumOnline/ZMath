@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(/**)",
+      "Edit(/**)",
+      "Read",
+      "Glob",
+      "Grep",
+      "LSP",
+      "Edit",
+      "Write",
+      "NotebookEdit",
+      "Bash",
+      "PowerShell",
+      "Agent",
+      "Skill",
+      "WebFetch",
+      "WebSearch",
+      "mcp__*"
+    ]
+  }
+}
