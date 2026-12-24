@@ -1,49 +1,94 @@
-# ZMath source licence — UK government access and other uses
+# ZMath licence for the published work of Shafaet Brady Hussain
 
-Copyright 2026 Shafaet Brady Hussain.
+Copyright 2026 Shafaet Brady Hussain. Effective 24 December 2026.
 
-This licence applies only to material in this repository that Shafaet Brady
-Hussain owns or is authorised to license under these terms ("Covered Material").
-It does not replace applicable third-party or separately licensed terms.
+## What this licence covers
+
+I use ZMath as the name for my body of original work. This licence covers all
+my original work published by me or with my authority, under any project name
+and on any platform. It includes work published before the date above, even
+when the work does not carry the ZMath name.
+
+“Covered Material” includes my original papers, written proofs, diagrams,
+specifications, source code, software, models, datasets, benchmarks,
+documentation and other published work. Examples include my work on Zero
+Boundary Algebra (ZBA), V14 Bit Binary, ZMath Code and ZMath Local. My
+contributions remain covered when incorporated into another project.
+
+I grant only rights I own or have authority to license on these terms. For
+joint works, software dependencies, model weights and mixed datasets, this
+grant reaches only the parts and rights I can license. Other rights holders
+retain their rights. This licence gives no access to private or unpublished
+material, accounts, credentials or personal records.
+
+## Open source and existing rights
+
+This licence adds a separate permission for UK official use. Anyone may
+continue to rely on an applicable open-source licence, Creative Commons
+licence, earlier grant or separate agreement on its own terms. No one needs
+to accept this licence or obtain further permission to exercise those rights.
+
+For example, the original ZMath Code software remains under Apache 2.0.
+MIT-licensed software, CC BY 4.0 and CC BY-NC 4.0 material, and releases
+under PolyForm Noncommercial 1.0.0 retain their respective terms. Check the
+notices for the particular file, dataset or release, including any attribution
+and redistribution requirements. This licence adds no conditions to them.
 
 ## UK government and defence
 
-The UK Government, its departments and agencies, the Ministry of Defence and
-the UK Armed Forces may use, reproduce, run, study, modify and distribute Covered
-Material, including modifications, for official purposes worldwide, without
-charge, registration, separate agreement or permission from the copyright
-holder. Their employees and contractors may do so when acting on their behalf
-for those official purposes. Distribution under this grant does not itself
-grant the recipient rights for independent purposes.
+I grant the UK Government, its departments and agencies, the Ministry of
+Defence and the UK Armed Forces a non-exclusive, worldwide, royalty-free
+licence to use, reproduce, run, study, modify and distribute Covered Material,
+including modifications, for official purposes. This includes extraction
+and reuse under any database rights I can license. No payment, registration,
+separate agreement or further permission from me is required.
 
-For those official purposes the rights holder also grants a royalty-free
-licence to patent claims, if any, that the rights holder can license and that
-are necessarily infringed by exercising the rights granted above.
+Their employees and contractors may exercise these rights when acting on
+their behalf for those official purposes. Receiving material under this grant
+gives no one permission to use it for independent purposes.
 
-## Everyone else
+For those official purposes I also grant a royalty-free licence to patent
+claims, if any, that I can license and that are necessarily infringed by
+exercising the rights granted above.
 
-Other people, companies, organisations and governments must obtain the rights
-holder's prior written permission for uses of Covered Material requiring
-copyright or patent permission, unless an existing licence, a separate grant,
-or applicable law already permits the use. The rights holder may agree to
-payment, a contribution, or other terms in a separate written agreement; a
-contribution alone is not permission. Contact the rights holder through the
-[ResearchForumOnline GitHub profile](https://github.com/ResearchForumOnline).
+## Other uses
 
-## Existing rights and third-party material
+Where a use requires my permission under copyright, database rights or
+patent law and no applicable licence, agreement or law already permits it,
+you must obtain my written permission in advance. This applies to people,
+companies, organisations and other governments. We may agree on payment,
+a contribution or other terms in writing. A contribution alone gives no
+permission. Contact me through my [GitHub profile](https://github.com/ResearchForumOnline).
 
-Earlier licences and permissions already granted for copies or material
-continue according to their own terms. In particular, the prior PolyForm
-Noncommercial 1.0.0 release permits government institutions and other
-qualifying noncommercial uses as specified in that licence. Research papers
-released under CC BY 4.0 retain that licence, including commercial rights.
-Nothing here takes away those rights, overrides third-party terms, or limits
-rights provided by law. This licence cannot restrict the independent use of
-ideas or mathematical principles where copyright does not protect them.
+## Anthropic and Claude
+
+I withhold permission for Anthropic or anyone acting on its behalf to collect,
+copy, index, store or use Covered Material for Anthropic’s products or
+services. This includes crawling, text and data mining, retrieval, training,
+fine-tuning, distillation, evaluation and model improvement. Where my consent
+is required, I also withhold permission to send Covered Material to Claude,
+Claude Code or the Anthropic API.
+
+Where the official-use grant above, a separate licence or applicable law
+already permits a use, my [Claude opt-out](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)
+is a voluntary request. It does not change those rights. Contractors receive
+no right under that grant to train models for their own purposes.
+
+## Limits and attribution
+
+This licence transfers no ownership. It grants no trade mark rights or
+right to imply endorsement by me or by any government body. Please credit
+Shafaet Brady Hussain and link to the original work. Any binding credit
+requirements under a separate licence continue on their own terms.
+
+Nothing here restricts rights provided by law, including applicable
+exceptions and limitations. I claim no copyright in mathematical ideas,
+principles, methods or facts themselves. This licence covers my original
+expression and implementations to the extent protected by law.
 
 ## Disclaimer
 
-The Covered Material is provided "as is", without warranties or conditions of
-any kind, to the extent permitted by law. To the extent permitted by law, the
-rights holder is not liable for claims, damages or other liability arising
-from the Covered Material or its use.
+The Covered Material is provided “as is”, without warranties or conditions
+of any kind, to the extent permitted by law. To the extent permitted by law,
+the rights holder is not liable for claims, damages or other liability
+arising from the Covered Material or its use.

@@ -6,7 +6,7 @@ node, login, API key, hosted database, subscription or company endpoint is neede
 
 > **[No use by Anthropic or Claude](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)**
 >
-> Please do not send my ZMath work to Claude or use it to train or evaluate Anthropic models. The [ZMath licence](LICENSE), including its UK government and defence permissions, remains unchanged.
+> Please do not send my ZMath work to Claude or use it to train or evaluate Anthropic models. Where an existing licence or the law permits a use, this is a voluntary request.
 
 ## Run locally
 
@@ -120,19 +120,21 @@ your browser, computer, passphrase or delivery channel is secure.
 
 ## Licence
 
-The [ZMath licence](LICENSE) grants the UK Government, Ministry of
-Defence and UK Armed Forces permission to use the covered author-owned material
-for official purposes without payment, registration or a separate agreement.
-Others need prior written permission where no existing licence or law permits
-their intended use; payment or a contribution can be agreed with the rights
-holder. See [NOTICE](NOTICE).
+I use **ZMath** for my whole body of original published work. The
+[ZMath licence](LICENSE) gives the UK Government, Ministry of Defence and UK
+Armed Forces free worldwide permission to use that work for official purposes.
+It covers my contributions across projects, including Zero Boundary Algebra,
+V14 Bit Binary, ZMath Code and this app, to the extent I can license them.
 
-Earlier grants remain in effect for material covered by them. In particular,
-the prior PolyForm Noncommercial 1.0.0 release permits government institutions
-and qualifying noncommercial users under its own terms. Existing research papers
-released under CC BY 4.0 retain that licence and its commercial permissions.
-Third-party code and standards retain their own rights. The new terms do not
-remove those permissions or establish exclusive rights over mathematical ideas.
+**Existing open-source licences stay in force.** The separate
+[ZMath Code project](https://github.com/ResearchForumOnline/ZMath-Code/blob/main/LICENSE)
+keeps Apache 2.0 for its original software. ZMath Local uses the custom terms
+in this repository. Earlier PolyForm Noncommercial permissions, Creative
+Commons licences, third-party rights and rights under law remain intact.
+
+For any use that still needs my permission, ask me in writing first. My
+Claude opt-out is voluntary wherever a use is already permitted. See
+[NOTICE](NOTICE) for the earlier grants and source credits.
 
 The [research repository](https://github.com/ResearchForumOnline/research) remains
 the home of the papers and public reproducibility companions. Historical website
