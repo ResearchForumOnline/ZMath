@@ -120,6 +120,14 @@ your browser, computer, passphrase or delivery channel is secure.
 
 ## Licence
 
+[ZMath Dual Key Licence 1.0](dual-key/LICENSE.md) is an additional offer
+for the original Dual Key vault and the specified CallChat integration.
+Noncommercial use is free. Organisations below US$1 million annual profit
+can trial commercial deployment for 12 months. The perpetual commercial
+licence is a one-time US$1 million per organisation for those at or above
+that threshold or continuing after trial. Joining a hosted CallChat meeting
+does not start a trial. Existing rights and licences continue independently.
+
 I use **ZMath** for my whole body of original published work. The
 [ZMath licence](LICENSE) gives the UK Government, Ministry of Defence and UK
 Armed Forces free worldwide permission to use that work for official purposes.

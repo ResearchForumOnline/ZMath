@@ -12,6 +12,7 @@ FILES = (
     'package.json', 'README.md', 'LICENSE', 'NOTICE', 'PROVENANCE.json',
     'VERIFICATION.json', 'test-vectors/zme1-v1.json',
     'scripts/preserve_public_site.py', 'scripts/verify_archive.py', 'scripts/build_release.py',
+    'dual-key/LICENSE.md', 'LICENSE-PREVIOUS-POLYFORM-NONCOMMERCIAL',
     'dual-key/index.html', 'dual-key/styles.css', 'dual-key/app.js', 'dual-key/README.md',
     'dual-key/site/assets/zmath-shield.js', 'dual-key/test/zmath-shield.test.mjs',
     'dual-key/test/ui.test.mjs', 'preserved/protected-mail/README.md',

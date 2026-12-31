@@ -46,8 +46,16 @@ Two AES-256-GCM layers do not become AES-512 or automatically double security. T
 
 The existing [protected-communications paper](https://github.com/ResearchForumOnline/research/blob/main/papers/zmail-callchat-protected-communications-1.0.md) and [encryption-profile audit](https://github.com/ResearchForumOnline/research/blob/main/artifacts/zba-1.1/ENCRYPTION_PROFILE_AUDIT.md) describe this profile. The paper is earlier research evidence; this release adds independently usable source custody and a local interface.
 
-## Checks and license
+## Checks and licensing
 
 Run `npm test` from the repository root. This includes the unchanged six-test vault suite plus new UI, source-hash, bounds and independent signed-envelope checks. **Run local self-test** checks synthetic encryption, decryption and wrong-passphrase rejection without using your entered content or inputs.
+
+[ZMath Dual Key Licence 1.0](LICENSE.md) gives an additional option for
+this vault and the specified CallChat Dual Key integration. Noncommercial
+use is free. Commercial deployment has a 12-month trial for organisations
+below US$1 million annual profit. At or above the threshold, or for use
+after the trial, a perpetual commercial licence costs US$1 million once per
+organisation. Hosted CallChat usage is free under this licence. The terms
+do not require payment for uses already authorised under other grants.
 
 See the [ZMath licence](../LICENSE) for the UK government and defence grant and terms for other uses. Prior PolyForm Noncommercial grants and earlier research-paper licences remain in effect under their own terms. These tests are regression evidence, not an independent cryptographic audit.

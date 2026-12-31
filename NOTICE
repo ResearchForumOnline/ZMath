@@ -16,3 +16,7 @@ licensed or third-party material retain their own licences and permissions.
 Preserved compatibility strings include CallChat, Matrix, QPU and IonQ labels.
 They identify old formats, not active services, hardware attestation, or security
 properties established by this standalone application.
+
+ZMath Dual Key Licence 1.0 is a separate option for the original Dual Key
+vault and specified CallChat integration. See dual-key/LICENSE.md.
+Previous rights and UK official-use grants remain in force.
